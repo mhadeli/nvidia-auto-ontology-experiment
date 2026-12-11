@@ -15,14 +15,7 @@ See [IMPLEMENTATION_PLAN.md](./IMPLEMENTATION_PLAN.md) for the full methodology,
 
 ## Demo Video
 
-> **TODO:** Replace the placeholder below with your walkthrough recording (Web UI catalog, Exploration graph, Semantic Input curation, and Chat before/after Trap 1).
->
-> **Easiest way on GitHub:** Edit `README.md` directly in the GitHub web UI and drag-and-drop your `.mp4` or `.mov` file into the editor — GitHub automatically uploads and renders an inline video player (`https://github.com/user-attachments/assets/...`).
->
-> *(Alternatively, link a YouTube/Loom recording or place a short GIF/screenshot in `docs/media/`.)*
-
-<!-- Paste GitHub-hosted video URL below on its own line once uploaded: -->
-`[Demo Video Coming Soon]`
+https://github.com/user-attachments/assets/184239e9-107e-4e35-a6f8-e00a8e505802
 
 ---
 
