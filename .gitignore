@@ -1,0 +1,32 @@
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Upstream NVIDIA repo (cloned locally, not tracked in this repo)
+upstream/
+
+# Raw & processed datasets (large CSVs / local DBs)
+data/raw/olist/*.csv
+data/raw/olist/*.zip
+data/processed/
+*.duckdb
+*.sqlite
+*.db
+
+# Evaluation run artifacts (keep markdown summaries if desired, ignore raw JSON dumps)
+eval/results/*.json
+eval/results/*.csv
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+[project]
+name = "nvidia-auto-ontology-experiment"
+version = "0.1.0"
+description = "Evaluation workbench testing NVIDIA/auto-ontology on the Olist Brazilian E-Commerce dataset"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "httpx>=0.28.1",
+    "kagglehub>=0.3.10",
+    "openai>=1.65.0",
+    "pandas>=2.2.3",
+    "psycopg[binary]>=3.2.5",
+    "python-dotenv>=1.0.1",
+    "pyyaml>=6.0.2",
+    "rich>=13.9.4",
+    "sqlalchemy>=2.0.38",
+]
+
+[tool.uv]
+managed = true
